@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+.env
+data/outputs/*
+data/logs/*
+!data/outputs/.gitkeep
+!data/logs/.gitkeep
+.vscode/
+*.egg-info/
+dist/
+build/
