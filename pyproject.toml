@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "human-body-simulation"
+version = "0.1.0"
+description = "Computational Physiology Simulator - Female Adult Body"
+requires-python = ">=3.11"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["config*", "core*", "models*", "cellular*", "organs*", "systems*", "brain*", "body*", "simulation*", "visualization*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
