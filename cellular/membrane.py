@@ -89,14 +89,14 @@ class MembraneConfig:
     
     # ── Na⁺/K⁺-ATPase Pump ──
     pump_max_rate: float = 1.0               # Maximum pump rate (normalized)
-    pump_atp_cost: float = 0.3               # ATP units consumed per second at max
+    pump_atp_cost: float = 0.05              # ATP units consumed per second at max
     pump_na_stoichiometry: float = 3.0       # Na⁺ ions pumped out per cycle
     pump_k_stoichiometry: float = 2.0        # K⁺ ions pumped in per cycle
     pump_half_atp: float = 0.3               # ATP fraction for half-max pump rate
     
     # ── Ca²⁺-ATPase Pump ──
     ca_pump_max_rate: float = 0.5            # Ca²⁺ pump rate
-    ca_pump_atp_cost: float = 0.05           # ATP cost for Ca²⁺ pump
+    ca_pump_atp_cost: float = 0.01           # ATP cost for Ca²⁺ pump
     
     # ── Transport Properties ──
     base_permeability: float = 0.8           # [0.0-1.0] base permeability
